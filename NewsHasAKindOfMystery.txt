@@ -1,0 +1,30 @@
+// Nixon in China -- News Has a Kind of Mystery
+
+$FontName	=	Arial 
+$FontSize	=	30
+$HorzAlign	=	Center
+$VertAlign	=	Bottom
+$Bold	=	TRUE
+$Underlined	=	FALSE
+$Italic	=	FALSE
+$XOffset	=	0
+$YOffset	=	0
+$TextContrast	=	10
+$Outline1Contrast	=	15
+$Outline2Contrast	=	7
+$BackgroundContrast	=	0
+$FadeIn	=	0 // Number of frames to execute fade in
+$FadeOut	=	0 // Number of frames over which to execute fade out
+
+$TapeOffset	=	FALSE
+
+00:12:52:00	,	00:12:52:29	,	News!
+00:12:54:00	,	00:12:54:29	,	News!
+00:12:56:00	,	00:12:56:29	,	News!
+00:12:57:00	,	00:13:01:29	,	News, news, news, | news, news, news, | news, news, news,
+00:13:02:00	,	00:13:07:29	,	has a, has a, has a, | has a kind of mystery...
+// TODO: Write up to Chou En-Lai's first interjection
+$VertAlign	=	Top
+00:20:22:00	,	00:20:26:00	,	Placeholder for | Chou En-Lai's interjections
+$VertAlign	=	Bottom
+// TODO: Finish writing
