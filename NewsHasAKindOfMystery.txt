@@ -1,4 +1,5 @@
 // Nixon in China -- News Has a Kind of Mystery
+// Libretto by Alice Goodman, music by John Adams
 
 $FontName	=	Arial 
 $FontSize	=	30
